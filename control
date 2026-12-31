@@ -1,0 +1,8 @@
+Package: com.local.tiktokshell
+Name: TikTokShell
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Native TikTok shell for iOS 12
+Maintainer: local
+Author: local
+Section: Applications
